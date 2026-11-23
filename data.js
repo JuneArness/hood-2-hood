@@ -96,6 +96,30 @@ window.H2H = {
         { src: "meltee-11.jpg", caption: "Head-on grille" },
         { src: "meltee-12.jpg", caption: "Rear three-quarter" }
       ]
+    },
+    {
+      // The Vice President's car. Add the year here (year: 1972, and a "Year" spec) once it's confirmed.
+      name: "Boattail",
+      make: "Buick", model: "Riviera",
+      owner_name: "Jonnathan Brown, Vice President",
+      tagline: "The Vice President’s Buick Riviera boattail.",
+      story: "Boattail is Vice President Jonnathan Brown’s Buick Riviera: copper paint under a white vinyl top, the famous boattail rear glass, long chrome trim from nose to tail, and a plate that says it all.",
+      specs: [
+        { label: "Make", value: "Buick" },
+        { label: "Model", value: "Riviera (boattail)" },
+        { label: "Paint", value: "Copper, white vinyl top" },
+        { label: "Wheels", value: "Black-and-chrome wheels, whitewall tires" },
+        { label: "Plate", value: "BOATAIL" },
+        { label: "Owner", value: "Jonnathan Brown, Vice President" }
+      ],
+      accent: "#ff8a3d", mode: "ring", speed: 5,
+      photos: [
+        { src: "riviera-01.jpg", caption: "The long side in the sun" },
+        { src: "riviera-02.jpg", caption: "Rear three-quarter, white top" },
+        { src: "riviera-03.jpg", caption: "Hood up, plate reads BOATAIL" },
+        { src: "riviera-04.jpg", caption: "Profile along the fence" },
+        { src: "riviera-05.jpg", caption: "Front end and bumper guards" }
+      ]
     }
   ],
 
